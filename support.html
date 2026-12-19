@@ -173,7 +173,7 @@
 
   <details>
     <summary>How does the app choose which of my anchors and rodes to use?</summary>
-    <p>It tries every anchor you carry on every rode aboard and recommends the pair that scores best. The score weighs the anchor’s estimated holding in tonight’s bottom against tonight’s pull; whether it will set in that bottom; whether it will reset when the pull swings round, which counts for more when a front is due or the tide turns; and how much chain will be out, up to one boat length. A rode too short for tonight’s scope, or an anchor wrong for the bottom, loses heavily; an anchor that has to be moved to another rode loses a little. For anything but a lunch stop, an anchor too small for the boat ranks below every one that is not, unless it holds more than all of them in tonight&rsquo;s bottom. Each rode is asked for its own scope: 4:1 for all chain, 7:1 for chain and rope, 10:1 for mostly rope, with more for an unsettled night, an unattended boat or a storm. Tested, those three pull at about the same angle at the anchor. On a chain-and-rope rode the app works from what is paid out. If the chain alone covers the all-chain scope, only chain goes out. If rope must go out too, the scope moves from 4:1 toward 7:1 by how much of what is out is rope. In a current, it keeps 7:1. If every rode is too short for tonight, the one that comes closest leads.</p>
+    <p>It tries every anchor you carry on every rode aboard and recommends the pair that scores best. The score weighs the anchor’s estimated holding in tonight’s bottom against tonight’s pull; whether it will set in that bottom; whether it will reset when the pull swings round, which counts for more when a front is due or the tide turns; and how much chain will be out, up to one boat length. A rode too short for tonight’s scope, or an anchor wrong for the bottom, loses heavily; an anchor that has to be moved to another rode loses a little. The weights are the app’s own; when a front is due or the tide turns, an anchor that resets poorly ranks below any that resets well and is otherwise fit. For anything but a lunch stop, an anchor too small for the boat ranks below every one that is not, unless it holds more than all of them in tonight&rsquo;s bottom. Each rode is asked for its own scope: 4:1 for all chain, 7:1 for chain and rope, 10:1 for mostly rope, with more for an unsettled night, an unattended boat or a storm. Tested, those three pull at about the same angle at the anchor. On a chain-and-rope rode the app works from what is paid out. If the chain alone covers the all-chain scope, only chain goes out. If rope must go out too, the scope moves from 4:1 toward 7:1 by how much of what is out is rope. In a current, it keeps 7:1. If every rode is too short for tonight, the one that comes closest usually leads.</p>
   </details>
 
   <details>
@@ -212,6 +212,32 @@
     <p>Yes. Set Current on the Anchor tab: steady for a river, reverses for a tidal stream, and
     its speed. The pull is added to the load, the scope is sized for wind and current together, and
     the app warns when a turning tide will make the anchor set again.</p>
+  </details>
+
+  <details>
+    <summary>Does the forecast need a signal?</summary>
+    <p>Yes. Fill from the forecast is the one part of the plan that needs a signal, and only when
+    you tap it. It sends the boat&rsquo;s position to Apple Weather (or, where Apple Weather does not
+    answer, the US National Weather Service) and fills the wind, gusts, a front due and the sea.
+    Nothing is sent until you tap. The tides, the currents and the rest of the plan work with no
+    signal.</p>
+  </details>
+
+  <details>
+    <summary>Where do the tides, currents and NOAA chart work?</summary>
+    <p>In US waters. They come from NOAA, which covers the United States and its territories. The
+    tide and current tables are carried in the app; the chart under the watch is drawn from
+    NOAA&rsquo;s chart service and needs a signal the first time you view an area. The forecast wind
+    works anywhere on iPhone and iPad. Outside US waters, enter the tide and current by hand.</p>
+  </details>
+
+  <details>
+    <summary>What does Read the chart here tell me?</summary>
+    <p>The bottom note and the charted depth nearest the boat, from NOAA&rsquo;s charts, carried in
+    the app. Where the chart says soft mud, hard sand or shells within a quarter mile, the app
+    offers it as tonight&rsquo;s holding ground. Where it says only mud or only sand, it leaves the
+    choice to you: a chart cannot tell soft mud from firm. The charted depth is at chart datum; the
+    app still works from your sounder.</p>
   </details>
 
   <details>
@@ -493,8 +519,11 @@
   <details>
     <summary>Does it need internet or my location?</summary>
     <p>Not for the calculator: Rainbow&rsquo;s End Anchoring works offline except for the optional map under the
-    watch plot, which needs a signal to draw Apple&rsquo;s imagery and is off unless you switch it on;
-    nothing you enter leaves your device. The anchor watch asks for location permission — and, from version 1.6.0, to use it
+    watch plot, which needs a signal to draw Apple&rsquo;s imagery and is off unless you switch it on, and
+    Fill from the forecast, which needs a signal when you tap it and sends the boat&rsquo;s position to
+    Apple Weather or the US National Weather Service, and to NOAA, for that spot&rsquo;s forecast and water
+    levels. The tide and current fills work offline, from NOAA&rsquo;s data carried in the app. Nothing
+    you enter leaves your device. The anchor watch asks for location permission — and, from version 1.6.0, to use it
     &ldquo;always&rdquo;, so the watch can keep running with the phone locked — and reads the GPS — which is satellites, not internet — on the device alone. The remote watch and
     sharing with crew are the features that need a connection: switch on &ldquo;Share to my other
     devices&rdquo; and the watch, and only the watch, is copied to your own iCloud so your other devices

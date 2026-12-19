@@ -105,6 +105,7 @@
   <h2>Contents</h2>
   <ul class="contents">
     <li><a href="#depth">Depth</a></li>
+    <li><a href="#tides">Tides, currents and the forecast</a></li>
     <li><a href="#scope">Scope</a></li>
     <li><a href="#load">The load</a></li>
     <li><a href="#current">Current</a></li>
@@ -137,13 +138,75 @@
   </table>
 
   <!-- ===================================================================== -->
+  <h2 id="tides">Tides, currents and the forecast</h2>
+  <h3>Filling the tide and the current</h3>
+  <p>Fill from the tide and Fill from the current work out NOAA&rsquo;s predictions on the phone, with
+  no signal, for the nearest station, from now until the time you say you are leaving.</p>
+  <div class="formula">Height (or speed) = mean + Σ f × H × cos(V<sub>0</sub> + u + σt − κ&prime;)
+    <small>H, κ&prime;, σ: each constituent&rsquo;s amplitude, Greenwich phase and speed, NOAA&rsquo;s
+    harmonic constants for the station · f, u, V<sub>0</sub>: the node factors and astronomical
+    arguments, Schureman&rsquo;s Manual of Harmonic Analysis and Prediction of Tides · for a current,
+    the speed along the stream, flood positive, at the shallowest depth NOAA predicts</small></div>
+  <div class="formula">Tide still to rise = highest water before leaving − water now · Fall expected = water now − lowest before leaving
+    <small>never below zero · the fall is the tide only; any wind setdown is yours to add · the current
+    is the strongest flood or ebb before leaving</small></div>
+  <div class="footing"><span><b>Published</b> the constants, the subordinate stations&rsquo; offsets and the method, NOAA CO-OPS</span><span><b>Physics</b> the harmonic sum</span><span><b>Our estimate</b> the safe side at a subordinate station, below</span></div>
+  <p class="muted">A station without constants of its own is worked as NOAA works it: the highs and
+  lows (or slacks and strengths) of a reference station, moved and scaled by NOAA&rsquo;s offsets. Where
+  a stand at the reference too small to settle decides a swing at the subordinate, the app works it
+  both ways and keeps the larger rise and the larger fall. Checked against NOAA&rsquo;s own 2027
+  tables, in Galveston Bay, Chesapeake Bay and elsewhere, the predictions agree to a median of about
+  a minute and a hundredth of a foot (a hundredth of a knot for currents).</p>
+  <p class="muted">Tide predictions are worked out on this phone from NOAA&rsquo;s harmonic constants.
+  They are not official NOAA predictions, and wind can move the water more than the tide does.
+  Current predictions are worked out on this phone from NOAA&rsquo;s harmonic constants. They are not
+  official NOAA predictions.</p>
+  <h3>Filling from the forecast</h3>
+  <p>Fill from the forecast fetches the hourly forecast for the boat&rsquo;s position, from Apple Weather
+  on an iPhone or iPad and from the US National Weather Service elsewhere, and offers figures for
+  the time from now until leaving. Nothing changes until you accept them.</p>
+  <div class="formula">Wind, gusts = the strongest forecast before leaving, rounded up to the knot
+    <small>gusts left out when within 3 kt of the wind</small></div>
+  <div class="formula">A front = the wind turns 90° or more from where it starts, while blowing 15 kt or more
+    <small>switched on only; the owner may switch it off</small></div>
+  <div class="formula">The sea, from the highest forecast wave: under 1 ft flat · 1 to 3 ft a short chop · 3 to 6 ft a moderate swell · over 6 ft rough</div>
+  <div class="formula">Wind setdown = water measured − NOAA&rsquo;s tide table, at the nearest live gauge within 15 nm
+    <small>added to the tide&rsquo;s fall only from NOAA&rsquo;s bay forecast (its lowest before leaving), never from
+    the reading now</small></div>
+  <div class="footing"><span><b>Published</b> the forecasts, Apple Weather and the National Weather Service; the water levels and bay forecasts, NOAA CO-OPS</span><span><b>Our estimate</b> the front rule, the sea bands, the 3 kt and the 15 nm</span></div>
+  <h3>The chart under the plot</h3>
+  <p>The Watch tab can draw NOAA&rsquo;s electronic chart under the plot, with paper-chart symbols, from
+  NOAA&rsquo;s Chart Display Service. It is placed exactly as the satellite map is: the map is asked for the
+  plot&rsquo;s span, and the plot is drawn to what the map reports it shows. It is not an official chart
+  and not for navigation; the depth the app works from is always the sounder&rsquo;s. Where NOAA has no
+  chart, the app says so: NOAA charts US
+  waters, and the app carries NOAA&rsquo;s own outline of its coastal, approach and harbor charts, rebuilt
+  with each version from NOAA&rsquo;s electronic charts.</p>
+  <h3>What the chart says about the bottom</h3>
+  <p>Under Holding ground, &ldquo;Read the chart here&rdquo; reads NOAA&rsquo;s chart where the boat is: the
+  bottom note nearest her within half a mile (the S, M, sft M and Sh of a paper chart) and the nearest
+  sounding within a tenth of a mile. Bottom notes are often a few tenths of a mile apart on a chart, so
+  the app says how far the note is, and offers it as the holding ground only within a quarter mile. The notes and soundings are carried in the app, taken from NOAA&rsquo;s electronic
+  charts with each version: where charts of different scales overlap, only the most detailed chart&rsquo;s
+  are kept, and only soundings of 100 ft or less. Nothing changes until the owner taps Use this.</p>
+  <p>The bottom words are NOAA&rsquo;s; which holding ground they mean is our reading. Soft mud is soft
+  mud; stiff or sticky mud is firm mud; silt is soft mud; clay is clay; hard sand is hard-packed sand and
+  fine sand loose sand; shells are shell; rock, stone and boulders are rock; coral is coral. A mix is read
+  by its first surface, the main one on a chart. Where the chart says only mud, or only sand, the app
+  suggests nothing: a chart does not tell soft mud from firm, and the anchor is the test. Gravel, pebbles
+  and cobbles have no holding ground of the app&rsquo;s, and it says so.</p>
+  <p>The charted depth is at chart datum, as the chart&rsquo;s soundings are, and shown to the foot below,
+  as the chart prints them. It is shown beside the sounder&rsquo;s figure, never in its place.</p>
+  <div class="footing"><span><b>Published</b> the bottom notes, soundings and coverage, NOAA Office of Coast Survey electronic navigational charts</span><span><b>Our estimate</b> which holding ground each bottom note means; the half mile, the quarter mile and the tenth</span></div>
+
+  <!-- ===================================================================== -->
   <h2 id="scope">Scope</h2>
   <h3>How much rode to pay out</h3>
   <p>A base ratio for the kind of rode, raised for wind, for a stop you will leave the boat on, for
   doubtful ground and for boats that range at anchor, and lowered for a short stop with someone
   aboard.</p>
   <div class="formula">Scope = base + wind + stop + ground + boat + shallow
-    <small>base: <span data-v="scope.baseChain">4</span>:1 all chain, <span data-v="scope.baseMixed">7</span>:1 chain and rope, <span data-v="scope.baseRope">10</span>:1 mostly rope · wind: +0.5 from 15 kt, +1 from
+    <small>base: <span data-v="scope.baseChain">4</span>:1 all chain, <span data-v="scope.baseMixed">7</span>:1 chain and rope, <span data-v="scope.baseRope">10</span>:1 mostly rope (chain under 15% of the rode) · wind: +0.5 from 15 kt, +1 from
     20, +1.5 from 25, +2.5 from 30, +4 from 40, sized halfway to the gusts, and in a current on the wind that
     pulls as hard as wind and current together (see Current) · stop: −1 a short stop, +0.5
     unsettled, +1 unattended, +2 storm · ground: +0.5 soft mud, grass or unknown · boat: +0.5 a
@@ -153,7 +216,8 @@
   <p>On a chain-and-rope rode the app works from what is paid out. If the chain alone covers the
   all-chain scope, it pays out chain only. If rope must go out too, it moves the base from 4:1
   toward 7:1 by the share of rope out. The two ends are published; the straight line between them
-  is our estimate.</p>
+is our estimate. In a current the chain floor below applies to all chain; a chain-and-rope rode
+whose chain falls short of that floor keeps 7:1 and is not blended.</p>
   <p class="muted">Pay out = scope × depth to reach. The chain&rsquo;s curve is checked separately
   below; it adds advice, never a longer pay-out.</p>
   <table class="work">
@@ -193,7 +257,7 @@
     catamaran, +0.1 a motor boat; a riding sail keeps about a third of the yaw above 1
     (<span data-v="load.sailYaw">1.0525</span> for a monohull), on one anchor or a mooring ball only, and not above
     40 kt or in a current of a knot or more — style 1.3 Med moored, 2.0 lines ashore · the peak load uses the gusts</small></div>
-  <div class="footing"><span><b>Our estimate</b> every factor</span></div>
+  <div class="footing"><span><b>Our estimate</b> every factor</span><span><b>Published</b> the brackets they sit in: a peak of 3 times the steady load, measured in a storm on a long nylon snubber, Practical Sailor, <i>Anchors</i>, vol. 3; waves add 20 to 35% by exposure and depth, Practical Sailor&rsquo;s rule of thumb, and a yaw of 60° adds 30 to 60%, measured, vol. 5</span></div>
   <p class="muted">The yaw allowance assumes a boat that lies fairly quietly. One that sails back
   and forth through 60° or more pulls harder, and her anchor holds less: in Practical Sailor&rsquo;s
   tests a 60° yaw took a fifth to two-thirds off the margin. From 20 knots, with no riding sail or
@@ -212,7 +276,14 @@
   takes up some of each surge, so on a rode with rope beyond the chain, or with a snubber, the real
   load is likely lower than this figure. The app does not count that stretch, or a rubber
   absorber&rsquo;s: no published test measures it on a boat at anchor well enough to count. So its
-  figures err on the high side for a nylon rode.</p>
+figures err on the high side for a nylon rode.</p>
+  <p class="muted">The app asks for a snubber of at least 20 ft, or the depth to reach if that is
+  more, and says 30 ft or more in a blow: Practical Sailor&rsquo;s range is 18 to 30 ft, and its
+  storm advice 30 ft and up. It holds the snubber to a fifth of its breaking strength, as the rode.
+  With all chain out and no snubber recorded, it warns; from 25 knots, or in a moderate or rough
+  sea, the warning becomes critical, because every surge then reaches the anchor as a jerk. The 25
+  knots is ours.</p>
+  <div class="footing"><span><b>Published</b> 18 to 30 ft, Practical Sailor, <i>Anchors</i>, vol. 4; 30 ft and up, vol. 5</span><span><b>Our estimate</b> the fifth, and the 25 knots</span></div>
   <table class="work">
     <tr><td>107 lb × <span data-v="load.surge">1.6</span> (short chop) × <span data-v="load.yaw">1.15</span> (a monohull&rsquo;s yaw)</td><td><span data-v="load.design">198</span> lb</td></tr>
   </table>
@@ -232,9 +303,15 @@
     <small>A<sub>lat</sub> = the underwater profile seen from abeam · β = the angle she lies to the stream:
     <span data-v="current.sheerSteady">15</span>° in a river, <span data-v="current.sheerTidal">30</span>° in a tidal
     stream, which the wind turns her across half the time</small></div>
-  <div class="footing"><span><b>Physics</b> water friction and crossflow</span><span><b>Published</b> the ITTC 1957 line; the Denny–Mumford formula</span><span><b>Our estimate</b> the areas and the angle</span></div>
+  <div class="footing"><span><b>Physics</b> water friction and crossflow</span><span><b>Published</b> the ITTC 1957 line; the Denny–Mumford formula</span><span><b>Our estimate</b> the areas, the angle, the 1.2 for a full-bodied hull and the crossflow&rsquo;s 1.0</span></div>
   <p class="muted">We take the waterline as 0.85 of her length and the profile from abeam as 0.65 of
   waterline × draft, keel included. A current is steady, so surge and yaw multiply the wind only.</p>
+  <p class="muted">Only two published figures exist, and the app&rsquo;s is above both. Hinz adds
+  about 300 lb for a 40-footer in 5 knots of current; Bamford adds about a tenth of the wind load.
+  Neither says how the boat lies to the stream, and most of the app&rsquo;s figure is the hull
+  lying across it (the second formula above). Until a load in a current is measured, the app errs
+  on the high side.</p>
+  <div class="footing"><span><b>Published</b> Hinz&rsquo;s and Bamford&rsquo;s figures, as quoted in Practical Sailor, <i>Anchors</i>, vol. 3</span></div>
   <table class="work">
     <tr><td>Wetted surface</td><td><span data-v="current.S">475</span> sq ft</td></tr>
     <tr><td>Underwater profile from abeam</td><td><span data-v="current.A">142</span> sq ft</td></tr>
@@ -281,10 +358,12 @@
   <div class="formula">Load at which the chain pulls straight = w × (L² − d²) ÷ (2d)
     <small>w = the chain&rsquo;s weight in water per foot · L = chain out · d = depth to reach</small></div>
   <div class="formula">Chain to keep the curve at a load T = √(d² + 2 × d × T ÷ w)</div>
-  <div class="footing"><span><b>Physics</b> the catenary</span><span><b>Published</b> chain weights, ACCO chain catalog and DIN 766</span></div>
+  <div class="footing"><span><b>Physics</b> the catenary</span><span><b>Published</b> chain weights, ACCO chain catalog and DIN 766</span><span><b>Our estimate</b> the 1.3</span></div>
   <p class="muted">Steel in water weighs <span data-v="cat.factor">0.87</span> of its weight in air (the
-  water it displaces). The weight in air is the chain maker&rsquo;s figure for your size and grade.
-  The app offers more chain only when it is cheap: never more than 1.3 times what is out.</p>
+  water it displaces). The weight in air is the chain maker&rsquo;s figure for your size and grade,
+except 7/16&Prime; G30, 1/4&Prime; G70, 1/2&Prime; G70 and 12 mm, which are scaled from the nearest
+published size. The app offers more chain only when it is cheap: never more than 1.3 times what is
+out.</p>
   <p class="muted">The two formulas above are for a rode that is all chain, like the worked example.
   With rope beyond the chain, the rope runs nearly straight from where the chain ends, so the app
   works both figures, and the angle the rode makes at the anchor, from the rode&rsquo;s true shape:
@@ -307,7 +386,7 @@
   Whether an anchor sets at all is a separate question, which the app asks separately.</p>
   <div class="formula">Holding = holding weight × holding factor
     <small>holding weight: the anchor&rsquo;s weight up to <span data-v="hold.ref">45</span> lb
-    (21 lb for an aluminum fluke anchor), and past it <span data-v="hold.ref">45</span> ×
+    (<span data-v="hold.refFluke">35</span> lb for a steel fluke anchor, 21 lb for an aluminum one), and past it <span data-v="hold.ref">45</span> ×
     (weight ÷ <span data-v="hold.ref">45</span>)<sup><span data-v="hold.exp">0.8</span></sup> · a claw
     under 44 lb, × √(weight ÷ 44) · the factor by design and bottom: a scoop anchor 45 in hard sand,
     14 in soft mud; a steel fluke anchor <span data-v="hold.flukeSand">30</span> in hard sand, 4 in
@@ -317,7 +396,7 @@
   <p>The margin is figured on the steady pull, with waves and yawing allowed for. The gusts are
   checked separately: if their peak load could exceed what the anchor holds, the app warns under
   What to watch.</p>
-  <div class="footing"><span><b>Our estimate</b> every factor, from the pattern of independent tests, not makers&rsquo; claims</span><span><b>Published</b> the soft-mud factors and set ratings are checked against Practical Sailor, &ldquo;Anchoring in Squishy Bottoms&rdquo;, 20 January 2015. The scoop factor is its mean, <span data-v="soft.scoopMean">13.8</span> lb per lb, rounded to <span data-v="soft.scoop">14</span>; the claw and steel fluke factors are below what it measured; the aluminum fluke&rsquo;s <span data-v="fluke.c32">50</span> is close to its 32° figure, <span data-v="fluke.t32">47.4</span>. The weight rate, the steel fluke&rsquo;s sand factors, the mushroom and the grapnel are checked against Practical Sailor, <i>Anchors</i>, vols. 1 and 2: holding across sizes, the 1999 sand test (about 18 lb per lb for a steel fluke anchor, a floor, capped at 1,000 lb) and small anchors tested in a dinghy.</span></div>
+  <div class="footing"><span><b>Published</b> the soft-mud holding factors for the scoop, plow, claw, steel fluke and aluminum fluke, and whether the scoop, plow, claw and fluke anchors set there, are checked against Practical Sailor, &ldquo;Anchoring in Squishy Bottoms&rdquo;, 20 January 2015. The scoop factor is its mean, <span data-v="soft.scoopMean">13.8</span> lb per lb, rounded to <span data-v="soft.scoop">14</span>; the claw and steel fluke factors are below what it measured; the aluminum fluke&rsquo;s <span data-v="fluke.c32">47.4</span> is its 32° figure, <span data-v="fluke.t32">47.4</span>. The weight rate, the steel fluke&rsquo;s sand factors, the mushroom in soft mud and the grapnel in sand are checked against Practical Sailor, <i>Anchors</i>, vols. 1 and 2: holding across sizes, the 1999 sand test (about 18 lb per lb for a steel fluke anchor, a floor, capped at 1,000 lb) and small anchors tested in a dinghy. The same sand test bounds the hard-sand column from below: Spade at least 62, Delta about 22, CQR about 17, Fortress about 47.</span><span><b>Our estimate</b> every other factor, from the pattern of independent tests, not makers&rsquo; claims; whether an anchor sets in any other bottom; how well each design resets after the pull reverses; and the margins wanted for each kind of stop. Resetting has been measured once through a full reversal, on anchors of 9 to 21 lb (<i>Anchors</i>, vol. 1): the CQR reset in none of the re-pulls and is rated with the fluke anchors, and the Rocna Original reset less surely than the newer scoops and is rated below them. No aluminum fluke anchor has been pulled through a full reversal. Turned through 140° they swiveled cleanly, but Practical Sailor&rsquo;s advice is that a fluke anchor may break out when the pull reverses, so the app rates fluke anchors as poor resetters until a test says otherwise.</span></div>
   <table class="work">
     <tr><td><span data-v="hold.weight">65</span> lb scoop anchor: holding weight 45 × (65 ÷ 45)<sup>0.8</sup></td><td><span data-v="hold.wEff">60.4</span> lb</td></tr>
     <tr><td><span data-v="hold.wEff">60.4</span> × <span data-v="hold.coef">26</span> in firm mud</td><td><span data-v="hold.lb">1,570</span> lb</td></tr>
@@ -331,15 +410,16 @@
   in soft mud over a firmer bottom, found the reverse: two FX anchors held 350 to 450 lb at 32° and
   100 to 200 lb at 45°, or would not set. Fortress answered that the mud was not deep enough for the
   flukes to open. So 45° pays only in deep soft mud. The app counts 32°, a factor of
-  <span data-v="fluke.c32">50</span> in soft mud, unless the bottom is soft mud or silt and you have
+  <span data-v="fluke.c32">47.4</span> in soft mud, unless the bottom is soft mud or silt and you have
   said the flukes are reset to 45°; then it counts <span data-v="fluke.c45">88.6</span>. In any other
   bottom it counts 32°, because at 45° the anchor will not set there.</p>
   <div class="footing"><span><b>Published</b> the two soft-mud figures, Practical Sailor, &ldquo;Anchoring in Squishy Bottoms&rdquo;, 20 January 2015 (the test Fortress sponsored, Chesapeake Bay, 2014); the earlier test, Practical Sailor, <i>Anchors</i>, vol. 2, &ldquo;As Clear As Mud&rdquo;</span><span><b>Our estimate</b> using the 45° figure only when you say the flukes are reset</span></div>
   <h3>The angle at the anchor</h3>
   <p>An anchor holds best when the rode pulls it along the bottom. When the rode lifts and pulls it
-  upward, it holds less. The holding factors above were measured with the rode meeting the anchor at
-  about <span data-v="angle.tested">7</span>°, so the app counts them in full up to that angle and
-  reduces them past it. A flatter pull is not credited above the tests.</p>
+  upward, it holds less. The soft-mud factors above were measured with the rode meeting the anchor at
+about <span data-v="angle.tested">7</span>°; the tests behind the other bottoms do not record their
+scope, and the app takes the same 7°. It counts the factors in full up to that angle and reduces
+them past it. A flatter pull is not credited above the tests.</p>
   <p>The angle is the rode&rsquo;s own angle where it meets the anchor, worked from its curve at
   tonight&rsquo;s steady pull (see The chain&rsquo;s curve), the same angle the rode drawing shows.
   Chain lies flat far longer than rope, so a short scope costs an all-chain rode little and a
@@ -359,7 +439,7 @@
   scoops and the claw kept about half, so fluke anchors (Danforth pattern and Fortress) have their
   own column. The tests also found that waves and gusts jerking a short rode loosen the bottom&rsquo;s
   grip. The app allows for gusts in the load, not here, so as not to count them twice.</p>
-  <div class="footing"><span><b>Published</b> holding against the angle at the anchor, in soft mud and fine sand, Practical Sailor, &ldquo;Short Scope Anchor Test&rdquo;, 20 April 2026</span><span><b>Our estimate</b> the 7° starting point, the lines drawn through their figures, and everything past 26°</span></div>
+  <div class="footing"><span><b>Published</b> holding against the angle at the anchor, in soft mud and fine sand, Practical Sailor, <i>Anchors</i>, vol. 5, &ldquo;Short Scope Anchor Test&rdquo; (2015; web edition 20 April 2026)</span><span><b>Our estimate</b> the 7° starting point, the lines drawn through their figures, and everything past 26°</span></div>
   <table class="work">
     <tr><td><span data-v="angle.paid">55</span> ft of chain out in 17.5 ft: the angle at the anchor</td><td><span data-v="angle.deg">9.2</span>°</td></tr>
     <tr><td>Angle factor for a scoop anchor at that angle</td><td><span data-v="angle.factor">0.91</span></td></tr>
@@ -372,21 +452,38 @@
   <h3>Big enough for the boat</h3>
   <p>A light night makes any anchor&rsquo;s margin look large, so the app also sizes the anchor against
   the boat. For a night aboard, a storm or a boat left unattended, the pick must hold, in good sand,
-  the load ABYC gives for a boat of her length in 30 knots of wind. A smaller anchor is never the pick
+  the load ABYC gives for a boat of her length or her beam in 30 knots of wind, whichever is higher. A smaller anchor is never the pick
   while a bigger one aboard holds as much tonight; it is marked as fine for a lunch stop. If it holds
   more than every bigger anchor in tonight&rsquo;s bottom, it can still be the pick, marked as small
   for her. Good sand is the bottom makers
   size their anchors for; a poorer bottom tonight is the margin&rsquo;s business, above.</p>
   <p>This is a minimum, not a recommended size: makers&rsquo; charts, which allow for poorer bottoms
   and harder weather, usually call for a bigger anchor.</p>
-  <div class="formula">Big enough = holding weight × holding factor in good sand ≥ the 30-knot load for her length
-    <small>30 knots: 360 lb at 20 ft · 490 at 25 · 700 at 30 · 900 at 35 · 1,200 at 40 · 1,600 at 50 ·
-    2,000 at 60, interpolated between</small></div>
+  <div class="formula">Big enough = holding weight × holding factor in good sand ≥ the 30-knot load for her length or her beam, whichever is higher
+    <small>30 knots: 360 lb at 20 ft (7 ft beam, 8 ft a power boat) · 490 at 25 (8, 9) · 700 at 30 (9, 11) · 900 at 35 (10, 13) · 1,200 at 40 (11, 14) · 1,600 at 50 (13, 16) ·
+    2,000 at 60 (15, 18), interpolated between; a catamaran is read on the sail beam column</small></div>
   <div class="footing"><span><b>Published</b> the working loads, ABYC H-40</span><span><b>Our estimate</b> the holding factor</span></div>
   <table class="work">
     <tr><td>65 lb scoop anchor: <span data-v="hold.wEff">60.4</span> × <span data-v="size.coefSand">45</span> in good sand</td><td><span data-v="size.sand">2,718</span> lb</td></tr>
-    <tr><td>A 46.7 ft boat in 30 knots: 1,200 + 6.7 × 40</td><td><span data-v="size.working">1,468</span> lb</td></tr>
+    <tr><td>By her length, 46.7 ft, in 30 knots: 1,200 + 6.7 × 40</td><td><span data-v="size.workingLength">1,468</span> lb</td></tr>
+    <tr><td>By her beam, <span data-v="size.beam">13.7</span> ft: 1,600 + 0.7 × 200</td><td><span data-v="size.workingBeam">1,740</span> lb</td></tr>
+    <tr><td>The higher governs</td><td><span data-v="size.working">1,740</span> lb</td></tr>
   </table>
+
+    <h3>How the app picks</h3>
+  <p>Every anchor aboard is tried on every rode and the pair that scores best is the pick. The score
+  adds: the margin, counted up to 5×; how likely the anchor is to set in tonight&rsquo;s bottom; how
+  well it resets when the pull reverses, counted four and a half times as heavily when a front is due
+  or the tide turns; and the chain out, up to one boat length. It takes away: a rode too short for its
+  own scope, by how short; an anchor wrong for the bottom; an anchor that must be moved to another
+  rode, or dug out and shackled on; a rope rode the windlass will not take. For a short stop a lighter
+  anchor is preferred, and for a storm or a boat left alone a heavier one. A rode marked Spare warp is
+  never ranked. When the pull reverses, an anchor that resets poorly ranks below any that resets well
+  and is otherwise fit. For a night aboard, a storm or an unattended boat the pick must also pass the
+  size rule above; when every anchor aboard is too small, the one that holds most in good sand leads.
+  The weights in the score are the app&rsquo;s own; no published ranking exists. When every rode is
+  short, the one closest to its own figure leads, within a point or two.</p>
+  <div class="footing"><span><b>Our estimate</b> every weight in the score</span></div>
 
   <!-- ===================================================================== -->
   <h2 id="strength">Strength of the gear</h2>
@@ -396,10 +493,13 @@
   and the rope. Shackles and swivels are not counted: each should be rated at least as high as the
   chain.</p>
   <div class="formula">Safe load: chain = breaking load ÷ <span data-v="str.chainFactor">4</span> · rope = breaking strength ÷ 5</div>
-  <div class="footing"><span><b>Published</b> chain working load limits, ACCO chain catalog and DIN 766; the margins makers publish them at, and European G40&rsquo;s figures, Practical Sailor, <i>Anchors</i>, vol. 3, &ldquo;Navigating the Grades of Anchor Chain&rdquo;</span><span><b>Our estimate</b> the 4 to 1 and the rope&rsquo;s 5 to 1</span></div>
+  <div class="footing"><span><b>Published</b> chain working load limits, ACCO chain catalog and DIN 766; the margins makers publish them at, and European G40&rsquo;s figures, Practical Sailor, <i>Anchors</i>, vol. 3, &ldquo;Navigating the Grades of Anchor Chain&rdquo;</span><span><b>Our estimate</b> the 4 to 1, the rope&rsquo;s 5 to 1, and the rope breaking strengths: typical new-rope figures; Practical Sailor&rsquo;s own run about 15% higher, Samson&rsquo;s published minimum a little lower</span></div>
   <p class="muted">Makers publish chain working load limits at different margins: in the US, G30 at a
   quarter of the breaking load and G43 at a third. So the app puts every chain on one footing, a
-  quarter of its breaking load. European G40 is its own grade: it breaks lower than US G43. Rope
+  quarter of its breaking load, where a breaking load is published or follows from the maker&rsquo;s
+own margin; European G40&rsquo;s other sizes and 12 mm are scaled from the published size. European G40 is its own grade: it breaks lower than US G43. Stainless
+  is the exception: with no breaking figure to hand, the app takes the published limit of 304 grade
+  as it stands, which is lower than 316&rsquo;s, so a stainless chain is judged on the safe side. Rope
   gets five to one because anchor rode is rarely new and rarely inspected end to end.</p>
   <table class="work">
     <tr><td>3/8&Prime; G43 chain, working load limit <span data-v="str.wll">5,400</span> lb × 3: breaking load</td><td><span data-v="str.break">16,200</span> lb</td></tr>
@@ -417,7 +517,8 @@
     <small>L = rode paid out · d = depth to reach · LOA = length overall</small></div>
   <div class="footing"><span><b>Geometry</b> the rode taken straight</span></div>
   <p class="muted">Taking the rode as straight is the safe side: the sag of the chain only ever
-  shortens its reach. The depth is tonight&rsquo;s highest water; at low water the same rode
+  shortens its reach. The depth is tonight&rsquo;s highest water with the surge allowance from Depth
+added (a fraction of a foot on the reach); at low water the same rode
   reaches a little further (on Rainbow&rsquo;s <span data-v="scope.out">70</span> ft, about
   <span data-v="swing.lowWater8">1.6</span> ft with an 8 ft fall), which the fence&rsquo;s GPS margin
   covers.</p>
@@ -461,6 +562,23 @@
     <tr><td>Bahamian: anchors apart</td><td><span data-v="bah.spacing">135.6</span> ft</td></tr>
     <tr><td>Bahamian: corridor width</td><td><span data-v="bah.width">93.4</span> ft</td></tr>
   </table>
+  <h3>Two anchors in a V</h3>
+  <p>For a storm or a front: two anchors from the bow on two rodes, 60 to 90° apart, the wider angle
+  toward the worst of the forecast wind. One anchor mostly carries the load at a time, so the second
+  must hold her alone: long enough at its own scope and the margin wanted on its own rode. With both
+  rodes fast she lies where the two circles of reach overlap, and she may cross between the anchors
+  when the wind turns.</p>
+  <div class="formula">Anchors apart: D = √(R₁² + R₂² − 2 R₁ R₂ cos θ) · bow to their midpoint: ½ √(R₁² + R₂² + 2 R₁ R₂ cos θ)
+    <small>R₁, R₂ = each rode&rsquo;s reach across the bottom · θ = the angle between them · equal rodes:
+    2R sin(θ/2) apart, R cos(θ/2) to the midpoint</small></div>
+  <div class="formula">The watch&rsquo;s fence: a circle about the midpoint between the two marks, out to the far edge of where she can lie, plus LOA and the GPS margin</div>
+  <div class="footing"><span><b>Geometry</b> the distances</span><span><b>Published</b> 60 to 90°, and never two anchors in line ahead, Practical Sailor, <i>Anchors</i>, vols. 2 and 5</span></div>
+  <table class="work">
+    <tr><td>Rainbow, 17.5 ft to reach: 175 ft on the first, reach √(175² − 17.5²)</td><td><span data-v="v.reach1">174.1</span> ft</td></tr>
+    <tr><td>150 ft on the second, reach √(150² − 17.5²)</td><td><span data-v="v.reach2">149.0</span> ft</td></tr>
+    <tr><td>Anchors apart at 60°: √(174.1² + 149.0² − 174.1 × 149.0)</td><td><span data-v="v.d60">163.0</span> ft</td></tr>
+    <tr><td>At 90°: √(174.1² + 149.0²)</td><td><span data-v="v.d90">229.2</span> ft</td></tr>
+  </table>
 
   <!-- ===================================================================== -->
   <h2 id="fence">The anchor watch&rsquo;s fence</h2>
@@ -503,7 +621,7 @@
     <small>reach: the rode&rsquo;s shape at <span data-v="late.load">300</span> lb · e: <span data-v="late.compass">10</span>°
     by the phone&rsquo;s compass, <span data-v="late.typed">15</span>° typed from the chartplotter · reach error
     <span data-v="late.reachErr">5</span>%</small></div>
-  <div class="footing"><span><b>Physics</b> the rode&rsquo;s shape</span><span><b>Our estimate</b> the errors</span></div>
+  <div class="footing"><span><b>Physics</b> the rode&rsquo;s shape</span><span><b>Our estimate</b> the errors, and the 300 lb pull the reach is figured at</span></div>
   <table class="work">
     <tr><td>70 ft out in 17.5 ft, pulled by 300 lb</td><td><span data-v="late.reach">67.5</span> ft</td></tr>
     <tr><td>By compass: 67.5 × sin 10°, rounded up</td><td><span data-v="late.unc">12</span> ft wider</td></tr>

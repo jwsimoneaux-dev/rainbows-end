@@ -51,7 +51,7 @@
 <main>
   <h1>Privacy Policy</h1>
   <!-- 1.6.0: revise the effective date when the background watch ships -->
-  <p class="meta">Rainbow&rsquo;s End Anchoring — Anchor &amp; Rode Calculator · Effective October 4, 2026</p>
+  <p class="meta">Rainbow&rsquo;s End Anchoring — Anchor &amp; Rode Calculator · Effective December 19, 2026</p>
 
   <p class="lead"><strong>The short version: Rainbow&rsquo;s End Anchoring sends nothing anywhere. Everything you
   enter — and, if you use the anchor watch, your GPS position — stays on your device. The
@@ -75,18 +75,30 @@
   app asks for location permission and reads your position from the device&rsquo;s GPS. Since version
   1.6.0 it also asks to use your location &ldquo;always&rdquo;: allow it and the watch keeps running with the
   phone locked or another app in front; decline and the watch runs only while the app is on
-  screen, as before. Either way, location is used only while a watch is armed.</p>
+  screen, as before. Either way, the watch uses location only while it is armed.</p>
   <p>Your position is used on the device and only on the device: it is compared against the fence,
   shown to you on screen, and the fence itself is kept in the app&rsquo;s local storage so the watch
   survives an app restart. The trail on the Watch tab is kept only in the app&rsquo;s memory while the
   watch is armed. No position is transmitted or shared — GPS works from satellites alone — unless
   you switch on the remote watch described next, which copies it to your own iCloud and nowhere
   else. Disarming the watch stops all use of location, and you can revoke the permission any time
-  in your device settings. If you never use the anchor watch, the app never asks for or touches
-  your location.</p>
+  in your device settings. If you never use the anchor watch, the tide and current fill or the
+  forecast described below, the app never asks for or touches your location.</p>
+  <p>Since version 2.7.0, when you tap Fill from the tide or Fill from the current on the Anchor
+  tab, the app reads your position once to choose the nearest NOAA tide or current station. The
+  stations&rsquo; data are carried in the app and the predictions are worked out on the device, so
+  nothing is sent anywhere and no signal is needed; the position is used for that choice and kept
+  on the device.</p>
+  <p>Since version 2.7.0, when you tap Fill from the forecast, the app sends the boat&rsquo;s position
+  to Apple Weather or the US National Weather Service to fetch the forecast for that spot, and to
+  NOAA for nearby water levels. Nothing else is sent, and nothing is sent unless you tap. Apple and
+  NOAA receive the position under their own terms; the app keeps no record of it.</p>
   <p>Since version 1.7.0 the Watch tab can draw Apple&rsquo;s satellite imagery under the plot. With the
   map switched on, Apple Maps receives the area shown in order to draw it, under Apple&rsquo;s terms;
   the app itself sends nothing, and the map is off unless you switch it on.</p>
+  <p>Since version 2.7.0 the Watch tab can draw NOAA&rsquo;s chart under the plot instead. If you choose
+  the chart, the app fetches chart images from NOAA for the area shown. Nothing else is sent. The
+  phone keeps the images it has shown, so an anchorage viewed once draws again without a signal.</p>
   <p>Since version 1.6.0 the app also asks to send you notifications, for three things only: an
   anchor alarm or an early warning while the phone is locked, and a warning that the watch itself
   has stopped — a notification the app schedules two minutes ahead and keeps pushing forward while
@@ -142,8 +154,8 @@
   third-party data-collection software. It does not read your contacts or anything else on your
   device; the one photo it ever uses is the one you choose for your boat, and that leaves the
   device only with crew you have given the code. It works offline — by design, because it is meant to be used at anchor, where
-  there is often no signal. The remote watch and sharing with crew are the two features that need
-  a connection, and both are optional.</p>
+  there is often no signal. The remote watch, sharing with crew, the forecast and the map are the
+  features that need a connection, and all are optional.</p>
 
   <h2>Purchases</h2>
   <p>Buying the app is handled entirely by the App Store or Google Play. We receive no payment
@@ -184,6 +196,12 @@
   until one opened it. The section now says what we do (we never see the code and do not read the
   record), how to treat the code, and that the event record carries no name, position or photo.
   It also names &ldquo;swing&rdquo; among the event kinds, which the boat has written since 1.7.0.</p>
+
+  <p><strong>November 2, 2026:</strong> for version 2.7.0, the Location section says the app
+  reads your position once when you tap Fill from the tide or Fill from the current, to choose the
+  nearest station, and keeps it on the device; and that Fill from the forecast sends the position to
+  Apple Weather or the National Weather Service, and to NOAA, when you tap it; and that the chart
+  under the plot, if you choose it, fetches chart images from NOAA for the area shown.</p>
 
   <h2>Contact</h2>
   <p>Questions about this policy: <a href="mailto:support@RainbowsEndMarine.com">support@RainbowsEndMarine.com</a>.</p>
