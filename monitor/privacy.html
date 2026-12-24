@@ -51,7 +51,7 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="meta">Rainbow&rsquo;s End Monitor — the free crew companion to Rainbow&rsquo;s End Anchoring · Effective October 4, 2026</p>
+  <p class="meta">Rainbow&rsquo;s End Monitor — the free crew companion to Rainbow&rsquo;s End Anchoring · Effective December 23, 2026</p>
 
   <p class="lead"><strong>The short version: Rainbow&rsquo;s End Monitor collects nothing. It reads a
   boat&rsquo;s anchor watch that the boat&rsquo;s owner chose to share with you, using a code the owner gave
@@ -59,7 +59,7 @@
   There is no account, no server of ours, and nothing to sign into.</strong></p>
 
   <h2>What the app is</h2>
-  <p>A boat running Rainbow&rsquo;s End Anchoring can share her anchor watch with crew by an
+  <p>A boat running Rainbow&rsquo;s End Anchoring can share her anchor watch with crew by a
   ten-character crew code. Enter the code in this app and you see the watch — the fence around
   the anchor, where the boat lies, the trail of where she has swung, and an alarm on your phone if
   she breaks out of the fence or falls silent — and you can find your way back to her behind an
@@ -72,7 +72,8 @@
   When you enter the code, this app computes the same name, fetches the record from Apple, and
   decrypts it on your phone. The record holds the fence, the boat&rsquo;s position and GPS accuracy, how
   far she has ranged, whether she is inside or outside the fence, a short recent trail, the time of
-  the report, the boat&rsquo;s name and hull color, the version of the boat&rsquo;s app, and — if the owner
+  the report, the boat&rsquo;s name and hull color, the wind forecast and predicted current the owner filled in, with
+  the station&rsquo;s name, the version of the boat&rsquo;s app, and — if the owner
   added one — a photo of the boat, also encrypted. We never see the code and do not read the
   record. Reading needs no iCloud account on your phone. The boat also
   writes two small records beside it: an event, whose record type says the kind of her
@@ -111,9 +112,8 @@
   signal, the app keeps a few things in its own storage on your phone: the codes you have joined
   with the boat&rsquo;s name and hull color, and for each code the boat&rsquo;s last known position and
   anchor, the time of that report, and the decrypted photo if there was one. It also remembers your
-  choice of feet or meters and whether the map is on. None of this leaves the phone. &ldquo;Leave this
-  watch&rdquo; or &ldquo;Forget this boat&rdquo; removes a code and what was kept under it; deleting the app removes
-  everything.</p>
+  choice of feet or meters and whether the map is on. None of this leaves the phone. &ldquo;Forget
+  this boat&rdquo; removes a code and what was kept under it; deleting the app removes everything.</p>
 
   <h2>Notifications</h2>
   <p>The app can tell you about the boat while it is closed. To do that it asks
@@ -123,15 +123,18 @@
   belong to a signed-in iCloud user, so alerts with the app closed need this phone signed into
   iCloud; reading the watch does not, and the Join screen says which is which. The app also
   schedules one local notification, fifteen minutes ahead, that fires if it hears nothing from the
-  boat in that time; if you allow Critical Alerts when iOS asks, that one notice sounds through the
-  silent switch and Do Not Disturb. &ldquo;Leave this watch&rdquo; and &ldquo;Forget this boat&rdquo; remove the subscriptions.</p>
+  boat in that time; if you allow Critical Alerts when iOS asks, that notice and the
+  boat&rsquo;s alarms sound through the silent switch and Do Not Disturb. &ldquo;Stop following&rdquo; ends the alerts and
+  removes the subscriptions. The code, the photo and the last position stay on this phone until you choose
+  &ldquo;Forget this boat.&rdquo;</p>
 
   <h2>What the app does not do</h2>
   <p>Rainbow&rsquo;s End Monitor contains no analytics, no advertising, no tracking of any kind, and no
   third-party data-collection software. It has no account system and no server. It does not read
   your contacts, photos, or anything else on your device. The map tiles come from Apple Maps under
   Apple&rsquo;s terms; the app sends Apple only what any map view sends to draw the area on screen. The
-  demo watch under the code DEMO-DEMO is built into the app and touches no network at all.</p>
+  demo watch under the code DEMO-DEMO is built into the app. It uses the network only if you turn on
+  the map.</p>
 
   <h2>Purchases</h2>
   <p>The app is free and contains no purchases.</p>
@@ -163,6 +166,10 @@
   opened it. The section now says what we do (we never see the code and do not read the record),
   how to treat the code, and that the event and heartbeat records carry no name, position or
   photo.</p>
+
+  <p><strong>Version 2.4.0:</strong> What the app reads names the wind forecast and the predicted current,
+  which the boat now sends. Notifications says what Stop following keeps: the code, the photo and the last
+  position stay on this phone until you choose Forget this boat.</p>
 
   <h2>Contact</h2>
   <p>Questions about this policy: <a href="mailto:support@RainbowsEndMarine.com">support@RainbowsEndMarine.com</a>.</p>

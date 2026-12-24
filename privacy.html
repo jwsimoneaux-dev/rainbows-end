@@ -51,7 +51,7 @@
 <main>
   <h1>Privacy Policy</h1>
   <!-- 1.6.0: revise the effective date when the background watch ships -->
-  <p class="meta">Rainbow&rsquo;s End Anchoring — Anchor &amp; Rode Calculator · Effective December 22, 2026</p>
+  <p class="meta">Rainbow&rsquo;s End Anchoring — Anchor &amp; Rode Calculator · Effective December 23, 2026</p>
 
   <p class="lead"><strong>The short version: Rainbow&rsquo;s End Anchoring sends nothing anywhere. Everything you
   enter — and, if you use the anchor watch, your GPS position — stays on your device. The
@@ -78,21 +78,28 @@
   screen, as before. Either way, the watch uses location only while it is armed.</p>
   <p>For the watch, your position is used only on the device: it is compared against the fence,
   shown to you on screen, and the fence itself is kept in the app&rsquo;s local storage so the watch
-  survives an app restart. The trail on the Watch tab is kept only in the app&rsquo;s memory while the
-  watch is armed. The watch does not transmit or share your position — GPS works from satellites alone — unless
+  survives an app restart. The trail on the Watch tab is kept in the app&rsquo;s local storage while
+  the watch is armed, and deleted when you disarm. The watch does not transmit or share your position — GPS works from satellites alone — unless
   you switch on the remote watch described next, which copies it to your own iCloud and nowhere
   else. Disarming the watch stops all use of location, and you can revoke the permission any time
   in your device settings. If you never use the anchor watch, the tide and current
-  fills, Read the chart here or the forecast, the app never asks for or touches your location.</p>
-  <p>Since version 2.7.0, when you tap Fill from the tide or Fill from the current on the Anchor
+  fills, the chart notes or the forecast, the app never asks for or touches your location.</p>
+  <p>Since version 2.8.0, the app keeps a log of nights at anchor, with the position of each, in its
+  storage on your device. It is not sent to us or anyone else. If you back up your device, the log is
+  part of that backup. You can switch it off, delete one night or delete them all in Settings.</p>
+  <p>Since version 2.7.0, when you fill from the tide or the current on the Anchor
   tab, the app reads your position once to choose the nearest NOAA tide or current station. The
   stations&rsquo; data are carried in the app and the predictions are worked out on the device, so
   nothing is sent anywhere and no signal is needed; the position is used for that choice and kept
   on the device.</p>
-  <p>Since version 2.7.0, when you tap Fill from the forecast, the app sends the boat&rsquo;s position
+  <p>Since version 2.7.0, when you fill from the forecast, the app sends the boat&rsquo;s position
   to Apple Weather or the US National Weather Service to fetch the forecast for that spot, and to
   NOAA for nearby water levels. Nothing else is sent, and nothing is sent unless you tap. Apple and
   NOAA receive the position under their own terms; the app keeps no record of it.</p>
+  <p>Since version 2.9.0 you can choose another place to plan for. The places you choose are kept on
+  your device. If you fill from the forecast, the chosen place&rsquo;s position is sent in place of your
+  own. Choosing a place on the map sends the area shown to Apple Maps, and to NOAA if the chart is
+  on.</p>
   <p>Since version 1.7.0 the Watch tab can draw Apple&rsquo;s satellite imagery under the plot. With the
   map switched on, Apple Maps receives the area shown in order to draw it, under Apple&rsquo;s terms;
   the app itself sends nothing, and the map is off unless you switch it on.</p>
@@ -130,7 +137,8 @@
   <p>Since version 1.5.0 an armed watch can also be shared with people who do not share your
   Apple ID: crew, guests, family ashore. This is off unless you turn on &ldquo;Share with crew&rdquo; on the
   Watch tab. When it is on, the boat device writes the same watch record, plus the boat&rsquo;s name, hull
-  color and, if you have added one, a photo of her, to the app&rsquo;s public iCloud database — a store Apple hosts for the app rather than
+  color and, if you have added one, a photo of her, and the wind and current rows on the plot (the
+  National Weather Service&rsquo;s forecast wind, and the predicted current with its station&rsquo;s name), to the app&rsquo;s public iCloud database — a store Apple hosts for the app rather than
   for any one account — encrypted with a key derived from a ten-character code the app shows
   you. Anyone you give the code to can read the watch and find the boat in the free companion
   app, Rainbow&rsquo;s End Monitor. The record is filed under a name derived from the code. Beside it the boat writes a small event record whose type says the kind of her latest event — alarm, swing, inside, quiet, or ended — because a notification cannot decrypt. That event carries no name, position or photo, and is filed under the same name. Apple holds the ciphertext
@@ -202,6 +210,11 @@
   nearest station, and keeps it on the device; and that Fill from the forecast sends the position to
   Apple Weather or the National Weather Service, and to NOAA, when you tap it; and that the chart
   under the plot, if you choose it, fetches chart images from NOAA for the area shown.</p>
+  <p><strong>Version 2.8.0:</strong> the Location section names the anchorage log, and says the trail is
+  kept in the app&rsquo;s storage while the watch is armed, not only in memory.</p>
+  <p><strong>Version 2.9.0:</strong> the Location section says you can choose another place to plan
+  for, where it is kept, and what is sent when you do. Sharing with crew says that crew now receive
+  the wind and current rows. Wind from Apple Weather is not sent to crew.</p>
 
   <h2>Contact</h2>
   <p>Questions about this policy: <a href="mailto:support@RainbowsEndMarine.com">support@RainbowsEndMarine.com</a>.</p>
