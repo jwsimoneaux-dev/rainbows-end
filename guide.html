@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rainbow’s End Anchoring and Monitor Guide</title>
+  <meta name="description" content="How to set up your boat, plan an anchorage, keep the anchor watch and share it with crew." />
+  <link rel="icon" type="image/png" sizes="64x64" href="favicon.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+</head>
+<body>
+<style>
+  :root {
+    --paper: #F6F8FA; --ink: #131A20; --muted: #55636E; --navy: #0B5C8A; --rule: #D8E0E7; --call: #D2691E;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #0C1116; --ink: #E8EEF3; --muted: #A5B2BC; --navy: #6FB6DF; --rule: #24303A; --call: #E8894A;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #0C1116; --ink: #E8EEF3; --muted: #A5B2BC; --navy: #6FB6DF; --rule: #24303A; --call: #E8894A;
+  }
+  body {
+    background: var(--paper); color: var(--ink);
+    font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
+    margin: 0; padding: 0 20px 80px;
+  }
+  main { max-width: 44rem; margin: 0 auto; }
+  h1, h3 {
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    text-wrap: balance; letter-spacing: -0.01em;
+  }
+  h1 { font-size: 1.9rem; margin: 52px 0 4px; }
+  .meta { color: var(--muted); font-size: 0.95rem; margin: 0 0 20px; max-width: 64ch; }
+  h2.part {
+    font-size: 0.8rem; font-family: system-ui, sans-serif; font-weight: 700;
+    letter-spacing: 0.12em; text-transform: uppercase; color: var(--navy);
+    margin: 48px 0 4px; padding-top: 16px; border-top: 1px solid var(--rule);
+  }
+  h3 { font-size: 1.4rem; margin: 36px 0 6px; scroll-margin-top: 16px; }
+  h4 { font-size: 1.02rem; margin: 22px 0 4px; }
+  p, li { max-width: 64ch; }
+  p { margin: 6px 0 12px; }
+  ol, ul { padding-left: 1.4em; margin: 6px 0 14px; }
+  li { margin: 4px 0; }
+  a { color: var(--navy); }
+  .toc { border: 1px solid var(--rule); border-radius: 8px; padding: 10px 18px 6px; margin: 8px 0 12px; }
+  .toc-h { font-weight: 700; font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin: 4px 0; }
+  .toc ol { columns: 2; column-gap: 28px; margin: 4px 0 8px; }
+  .toc li { margin: 2px 0; break-inside: avoid; }
+  figure { margin: 18px 0 22px; }
+  figure img { display: block; width: 100%; max-width: 300px; height: auto; border: 1px solid var(--rule); border-radius: 14px; }
+  figcaption { color: var(--muted); font-size: 0.92rem; max-width: 60ch; margin-top: 8px; }
+  figcaption strong { color: var(--ink); }
+  b.n { display: inline-block; min-width: 1.35em; height: 1.35em; line-height: 1.35em; border-radius: 50%; background: var(--call); color: #fff; text-align: center; font-size: 0.8rem; font-weight: 700; }
+  .contact {
+    border-left: 4px solid var(--navy); border-radius: 4px;
+    padding: 10px 16px; margin: 36px 0 0;
+    background: color-mix(in srgb, var(--navy) 7%, transparent);
+  }
+  .contact p { margin: 6px 0; }
+  /* The family footer (brand standards, section 7): the Designed-by line, the wish, then the copyright. */
+  .brand-foot .soon { color: var(--muted); font-style: italic; max-width: 62ch; margin: 28px 0 0; }
+  .brand-foot .wish { color: var(--muted); font-style: italic; font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; font-size: 1.02rem; max-width: 58ch; margin: 40px 0 0; }
+  .brand-foot .foot { color: var(--muted); font-size: 0.9rem; margin: 10px 0 0; }
+  @media (min-width: 720px) {
+    figure { display: flex; gap: 22px; align-items: flex-end; }
+    figure img { flex: 0 0 280px; }
+  }
+  @media (max-width: 480px) { .toc ol { columns: 1; } }
+  /* Printed: one column, no contents box, each part on a new page, pictures kept whole. */
+  @media print {
+    :root { --paper: #fff; --ink: #000; --muted: #333; --navy: #0B5C8A; --rule: #bbb; --call: #D2691E; }
+    body { padding: 0; font-size: 11pt; }
+    main { max-width: none; }
+    .toc { display: none; }
+    h1 { margin-top: 0; }
+    h2.part { break-before: page; border-top: 0; }
+    h3, h4 { break-after: avoid; }
+    figure { display: flex; gap: 16px; align-items: flex-end; break-inside: avoid; }
+    figure img { flex: 0 0 2.2in; max-width: 2.2in; }
+    b.n { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    a { color: inherit; text-decoration: none; }
+  }
+</style>
+<main>
+  <h1>Rainbow’s End Anchoring and Monitor — the guide</h1>
+  <p class="meta">How to do each job, in the order you meet it: set up your boat, plan the stop, anchor, keep the watch, and share it with crew. For Anchoring 2.9.0 and Monitor 2.4.0.</p>
+  <p>Anchoring is an aid to judgment, not a substitute for it. Its holding and load figures are estimates. Check your set, watch your anchor, and if the app disagrees with your judgment, trust your judgment.</p>
+  <nav class="toc"><p class="toc-h">Contents</p><ol><li><a href="#setup">Set up your boat</a></li><li><a href="#demo">Try the alarm at the dock</a></li><li><a href="#plan">Plan the stop</a></li><li><a href="#answer">Read the answer</a></li><li><a href="#ways">Other ways to lie</a></li><li><a href="#arm">Arm the watch</a></li><li><a href="#night">Through the night</a></li><li><a href="#alarm">When the alarm sounds</a></li><li><a href="#leave">Weigh anchor</a></li><li><a href="#share">Share the watch</a></li><li><a href="#follow">Follow a boat</a></li><li><a href="#shore">Alarms ashore</a></li><li><a href="#find">Find the boat</a></li><li><a href="#watchapp">Apple Watch</a></li><li><a href="#signal">What needs a signal</a></li><li><a href="#words">The apps’ own words</a></li></ol></nav>
+
+  <h2 class="part">Part 1 — Anchoring, aboard</h2>
+  <h3 id="setup">Set up your boat</h3>
+  <h4>The first time</h4>
+  <ol><li>Open the app and read the first page.</li><li>Tap <strong>I understand — set up my boat</strong>.</li><li>Give the five answers: length, bow roller height, your anchor, your rode, and how your depth sounder is calibrated.</li><li>Tap <strong>See tonight’s answer</strong>.</li></ol>
+  <p>Measure the bow roller from the water to where the rode leaves the boat. The rode has to reach that far too.</p>
+  <h4>The rest, when you have ten minutes</h4>
+  <p>Open the <strong>Boat</strong> tab. The closer it is to your boat, the better the figures.</p>
+  <ul><li><strong>The boat.</strong> Beam, draft, displacement, rig and windage.</li><li><strong>Anchors.</strong> Each one aboard, with its model and weight. Choose the model: the app ranks only an anchor whose model it knows.</li><li><strong>Rodes.</strong> Segment by segment, from the anchor outward.</li><li><strong>Snubber or bridle, and shore lines.</strong> What you carry, and how long.</li></ul>
+  <p>For a charter boat, tap <strong>Add a boat</strong>. Each boat keeps its own gear. Units are in <strong>Settings</strong>.</p>
+
+  <h3 id="demo">Try the alarm at the dock</h3>
+  <ol><li>On the <strong>Watch</strong> tab, tap <strong>Try it with the demo</strong>. A pretend boat lies to her anchor.</li><li>Tap <strong>Drag her</strong>. The boat leaves the fence and the alarm sounds, as it would at anchor.</li><li>Tap <strong>Mute</strong>, or <strong>Bring her back</strong>.</li><li>Tap <strong>Disarm the watch</strong>, then switch off <strong>Demo place</strong> in Settings.</li></ol>
+  <p>Do this once before you rely on the alarm. A demo watch is never shared.</p>
+
+  <h3 id="plan">Plan the stop</h3>
+  <figure><img src="guide/plan.png" width="375" height="728" alt="Where and when" /><figcaption><strong>Where and when.</strong> Now or planning ahead, then one button to fill in the conditions. From the demo.</figcaption></figure>
+  <h4>Anchoring now</h4>
+  <ol><li>On the <strong>Anchor</strong> tab, choose how you are anchoring. <strong>Regular</strong> is one anchor down, free to swing.</li><li>Under <strong>Where and when</strong>, choose <strong>Anchoring now</strong>. Check <strong>Depart</strong>.</li><li>Tap <strong>Fill in for right now</strong>. The app looks up the forecast, tide, current and holding ground.</li><li>Read what each one found, then tap <strong>Use these</strong>. Nothing changes until you do.</li><li>Enter the <strong>depth on the sounder</strong> yourself.</li><li>Choose the kind of stop: lunch, overnight, leaving the boat, or storm.</li></ol>
+  <p>You can enter any of these yourself. Each says where its figure came from. <strong>Not set yet</strong> means it is still the starting figure.</p>
+  <p>Tides, currents and charts cover US waters. Elsewhere, enter the tide and current by hand.</p>
+  <h4>Planning ahead</h4>
+  <ol><li>Choose <strong>Planning ahead</strong>, then <strong>Place</strong> and <strong>Arrive</strong>. Pick a place on the chart, enter coordinates, or use one you have been to.</li><li>Tap <strong>Fill in this plan</strong>.</li><li>When you arrive, switch to <strong>Anchoring now</strong>, read your sounder, and fill again.</li></ol>
+
+  <h3 id="answer">Read the answer</h3>
+  <figure><img src="guide/answer.png" width="375" height="728" alt="The answer" /><figcaption><strong>The answer.</strong> How much rode to pay out, with the margin and the warnings beside it. From the demo.</figcaption></figure>
+  <ul><li><strong>Pay out.</strong> How much rode, and the scope that makes. It stays at the top as you scroll.</li><li><strong>The margin.</strong> Estimated holding divided by the estimated pull. Green meets what this kind of stop needs. Amber does not. Red means the anchor is not expected to hold.</li><li><strong>What to watch.</strong> Each warning gives the risk and what to do. Tap <strong>More</strong> for the rest.</li><li><strong>Tonight, hour by hour.</strong> After a forecast fill, the margin for each hour until you leave.</li><li><strong>Why this anchor.</strong> Every anchor and rode aboard, compared. Tap one to plan with it instead.</li></ul>
+  <p>Tap <strong>ⓘ</strong> beside a figure for what it means.</p>
+  <p>With one anchor down, set <strong>What I paid out</strong> to what you put out. The drawing, the swing circle and the fence follow your figure.</p>
+
+  <h3 id="ways">Other ways to lie</h3>
+  <ul><li><strong>Mooring ball.</strong> The swing circle, a pennant length for your bow, and the pull on the ball. The app cannot judge the mooring itself. Check its rating, the pennant and the shackle.</li><li><strong>Med mooring.</strong> How far off the quay to drop.</li><li><strong>Lines ashore.</strong> The anchor, and the length of each line.</li><li><strong>Bahamian moor.</strong> Two anchors in line with the stream, and how far apart.</li><li><strong>Two anchors in a V.</strong> For a storm or a front. The angle, and where to drop each anchor. Each must hold the boat alone.</li></ul>
+
+  <h3 id="arm">Arm the watch</h3>
+  <h4>As the anchor goes down</h4>
+  <ol><li>Open the <strong>Watch</strong> tab.</li><li>Choose where you are standing: at the bow, amidships or at the stern. Away from the bow, point the phone toward it.</li><li>Tap <strong>Mark the drop &amp; arm the watch</strong>.</li><li>The first time, allow location <strong>Always</strong>, notifications and <strong>Critical Alerts</strong>.</li><li>Plug the phone in. The GPS uses the battery.</li></ol>
+  <p>With <strong>Always</strong>, you can lock the phone or use another app. Without it, keep the app open. With Critical Alerts, the alarm’s notice sounds through the silent switch and Do Not Disturb.</p>
+  <p>With two anchors, mark each one as it goes down. On a ball, at a quay or with lines ashore, mark once you are made fast.</p>
+  <h4>If the anchor is already down</h4>
+  <ol><li>With one anchor down, tap <strong>The anchor is already down</strong>.</li><li>Go to the bow. Back down gently until the rode is straight ahead, and hold it there.</li><li>Point the phone along the rode and tap <strong>Mark the anchor &amp; arm the watch</strong>.</li></ol>
+  <p>The fence is a little wider, by how far the mark may be off.</p>
+
+  <h3 id="night">Through the night</h3>
+  <figure><img src="guide/watch.png" width="375" height="728" alt="The armed watch" /><figcaption><strong>The armed watch.</strong> The word, the sea room and the plot. Disarm stays at the foot. From the demo.</figcaption></figure>
+  <p>The large word says how the boat lies.</p>
+  <ul><li><strong>WATCHING.</strong> The boat is inside the fence.</li><li><strong>EARLY WARNING.</strong> The boat is near the fence. A soft chime sounds once.</li><li><strong>EDGING OUT.</strong> The boat is outside, but not yet long enough or far enough for the alarm.</li><li><strong>DRAGGING.</strong> The boat is outside the fence. The alarm sounds.</li><li><strong>SWING ALARM.</strong> The boat has swung into the sector you set.</li><li><strong>GPS QUIET.</strong> No fixes are arriving. The watch is not watching.</li></ul>
+  <h4>Change the fence</h4>
+  <p>Tap <strong>−</strong> or <strong>+</strong> beside <strong>Fence</strong>. It will not go inside the boat’s own swing, or past twice the recommended size.</p>
+  <h4>Guard one side</h4>
+  <ol><li>Switch on <strong>Swing alarm</strong>.</li><li>Turn the <strong>From</strong> and <strong>To</strong> edges until the sector covers the water you want guarded, such as a shoal or a neighbor.</li><li>To swap sides, tap <strong>Guard the other side</strong>.</li></ol>
+  <p>It works at one anchor and on a mooring ball.</p>
+  <h4>Change the picture</h4>
+  <p>Under <strong>Display</strong>, choose north up or heads up, and <strong>Plot only</strong>, <strong>Satellite</strong> or <strong>Chart</strong>. Do not navigate by the chart. <strong>Night view</strong> turns the whole app red on black.</p>
+  <p>Where you have filled them in, arrows by the plot show the forecast wind and the predicted current for the hour.</p>
+
+  <h3 id="alarm">When the alarm sounds</h3>
+  <figure><img src="guide/alarm.png" width="375" height="728" alt="The alarm" /><figcaption><strong>The alarm.</strong> The boat has been walked out past the fence. Mute is above Disarm. From the demo.</figcaption></figure>
+  <ol><li>Tap <strong>Mute</strong>. The watch stays armed.</li><li>Look at the plot. A trail leading away from the anchor means the boat is dragging.</li><li>Go on deck and check the rode, the depth and the boats near you.</li></ol>
+  <p>A muted alarm sounds again if the boat goes 50 ft farther out, or comes back inside and leaves again. Muting the swing alarm never mutes the fence alarm.</p>
+  <p>If you are moving the boat yourself, disarm.</p>
+  <p>If you get the notice <strong>The watch is not watching</strong>, open the app. No fixes have arrived for about two minutes.</p>
+
+  <h3 id="leave">Weigh anchor</h3>
+  <ol><li>Tap <strong>Disarm the watch</strong>, then <strong>Disarm</strong>. The trail is deleted, and sharing stops.</li><li>A watch of an hour or more is kept in the anchorage log, on this phone.</li></ol>
+  <p>Back at the same place, the app shows how you lay there. The log’s switch and its delete buttons are in <strong>Settings</strong>.</p>
+
+  <h3 id="share">Share the watch</h3>
+  <h4>With crew</h4>
+  <ol><li>With the watch armed, switch on <strong>Share with crew</strong>.</li><li>Tap <strong>Send…</strong> and send the ten-character code.</li><li>Your crew enter it in the free Rainbow’s End Monitor.</li></ol>
+  <p>Treat the code like a key: anyone who has it can see where the boat is. It stays the same until you tap <strong>New code</strong>. The phone aboard needs a signal.</p>
+  <h4>Take your own phone ashore</h4>
+  <p>Leave a second iPhone or iPad aboard, signed in to the same Apple ID.</p>
+  <ol><li>On the phone, switch on <strong>Share to my other devices</strong>.</li><li>On the second device, open the Watch tab, tap <strong>Look for a shared watch</strong>, then <strong>Take over this watch here</strong>.</li><li>Disarm the phone.</li><li>On the second device, switch on <strong>Share with crew</strong>. Enter that code in the Monitor on your phone.</li></ol>
+
+  <h2 class="part">Part 2 — The Monitor, ashore</h2>
+  <h3 id="follow">Follow a boat</h3>
+  <figure><img src="guide/monitor.png" width="375" height="728" alt="The Monitor" /><figcaption><strong>The Monitor.</strong> The boat’s fence, position and swing sector, on a crew phone. From the demo.</figcaption></figure>
+  <ol><li>Get the ten-character code from the boat.</li><li>Enter it in the Monitor and tap <strong>Look for the watch</strong>.</li><li>Allow notifications and Critical Alerts, so the alarm can wake you with the app closed.</li><li>Check that this phone is signed in to iCloud. Alerts with the app closed need it.</li></ol>
+  <p>You see the fence, the boat and the trail, as the boat last reported them. The boat reports about every 20 seconds.</p>
+  <p>Tap <strong>Boats</strong> for the list of boats. The phone follows one boat at a time. <strong>Stop following</strong> ends the alerts and keeps the boat on the list. <strong>Forget this boat</strong> deletes the code, the photo and the last position.</p>
+  <p>To try it without a boat, tap <strong>Open the demo watch</strong>.</p>
+
+  <h3 id="shore">Alarms ashore</h3>
+  <ul><li><strong>DRAGGING</strong> or <strong>SWING ALARM.</strong> The boat reported it. Call the boat, or go back.</li><li><strong>GPS QUIET.</strong> The phone aboard has lost its GPS. The boat is not being watched.</li><li><strong>STALE</strong>, then <strong>NO WORD.</strong> The boat’s reports have stopped. The phone aboard may have lost its signal or its power. Find out which.</li><li><strong>NO SIGNAL HERE.</strong> Your own phone cannot hear the boat. Move to where it has a signal.</li></ul>
+  <p>With the app open, the phone sounds after three minutes without a report. With the app closed, a notice comes after fifteen.</p>
+  <p><strong>Silence here</strong> quiets this phone only. A drag you silence sounds again if the boat goes 50 ft farther out. Only the boat can disarm the watch.</p>
+
+  <h3 id="find">Find the boat</h3>
+  <figure><img src="guide/find.png" width="375" height="728" alt="Find the boat" /><figcaption><strong>Find the boat.</strong> The bearing and distance. The arrow appears when the compass reports. From the demo.</figcaption></figure>
+  <ol><li>Tap <strong>Find the boat</strong> and allow location.</li><li>Hold the phone flat, top edge forward.</li><li>Turn until the arrow points up, and go that way. The bearing and distance are beside it.</li></ol>
+  <p>If the arrow is gray, move the phone in a figure eight, away from steel and magnets. Within about 50 ft the screen says to look up.</p>
+  <p>It works without a signal, from the boat’s last known position.</p>
+
+  <h3 id="watchapp">Apple Watch</h3>
+  <ol><li>Install the Monitor on the Watch. It needs watchOS 10 or later.</li><li>Join the boat on the iPhone. The boat then appears on the Watch.</li></ol>
+  <p>The Watch shows the watch and the arrow. Add the complication to see the boat’s last word on the watch face.</p>
+
+  <h2 class="part">Part 3 — Reference</h2>
+  <h3 id="signal">What needs a signal</h3>
+  <ul><li><strong>No signal needed:</strong> the plan, the tides, the currents, the chart notes, the anchor watch and its alarm aboard, and the arrow to the boat’s last known position.</li><li><strong>Signal needed:</strong> the forecast, the satellite map, sharing the watch, and following a boat.</li><li><strong>The first time only:</strong> the NOAA chart, for each area you view.</li></ul>
+  <h3 id="words">The apps’ own words</h3>
+  <ul><li><strong>Bow roller to seabed</strong> — the depth the scope is worked from: the water, the tide still to rise, and the height of the bow roller.</li><li><strong>Fence</strong> — the line around the boat’s swing, plus 50 ft for GPS error. Crossing it sounds the alarm.</li><li><strong>Margin</strong> — estimated holding divided by estimated pull. At 2×, the anchor should hold twice the pull.</li><li><strong>Sea room</strong> — how far the boat is from the fence.</li><li><strong>Sector</strong> — the part of the circle the swing alarm guards.</li><li><strong>Trail</strong> — where the boat has been since the watch was armed.</li></ul>
+
+  <div class="contact">
+    <p><strong>Questions this guide doesn&rsquo;t answer?</strong> <a href="support.html">Anchoring’s support page</a> and <a href="monitor/support.html">the Monitor’s</a> have the rest, or write to
+    <a href="mailto:support@RainbowsEndMarine.com">support@RainbowsEndMarine.com</a>.</p>
+  </div>
+  <footer class="brand-foot">
+    <p class="soon">Designed by Rainbow&rsquo;s End Marine. Apps for sailors, by sailors.</p>
+    <p class="wish">May you find a rainbow&rsquo;s end and treasure found wherever you sail or set your anchor.</p>
+    <p class="foot">&copy; 2026 Rainbow&rsquo;s End Marine, LLC · <a href="mailto:support@RainbowsEndMarine.com">support@RainbowsEndMarine.com</a> &middot; <a href="https://www.RainbowsEndMarine.com">www.RainbowsEndMarine.com</a></p>
+  </footer>
+</main>
+</body>
+</html>
