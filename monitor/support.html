@@ -85,8 +85,8 @@
   <details>
     <summary>Can I try it without a boat?</summary>
     <p>Yes. Tap <strong>Open the demo watch</strong> on the first screen, or type the code
-    <strong>DEMO-DEMO</strong>. It is a boat called Rainbow lying to her anchor, built into the app
-    with no network needed. &ldquo;Find the boat&rdquo; in the demo places her 600 ft northeast of wherever you
+    <strong>DEMO-DEMO</strong>. It is a boat called Rainbow lying to her anchor, built into the app. It
+    needs a network only if you turn on the map. &ldquo;Find the boat&rdquo; in the demo places her 600 ft northeast of wherever you
     are standing, so the arrow has somewhere real to point and the figures change as you walk.</p>
   </details>
 
@@ -120,14 +120,16 @@
     <summary>Do I have to type the code every day?</summary>
     <p>No. Boats this phone has joined are listed on the first screen; tap one to look for her
     again. The boat&rsquo;s code stays the same until the owner chooses a new one, so a crew who joined at
-    the dock on Monday still find her on Friday. &ldquo;Forget this boat&rdquo; removes an entry.</p>
+    the dock on Monday still find her on Friday. <strong>Stop following</strong> ends
+    the alerts and keeps the boat on the list. <strong>Forget this boat</strong> removes the boat, the
+    code, the photo and the last position.</p>
   </details>
 
   <h2>The watch</h2>
 
   <details>
     <summary>What do the alarms mean?</summary>
-    <p>There are four, and a fifth notice. <strong>A breach:</strong> the boat reports she is
+    <p>There are five, and a sixth notice. <strong>A breach:</strong> the boat reports she is
     outside her fence; your phone sounds within seconds with the watch on screen, or shows a
     notification within seconds with the app closed. <strong>A swing:</strong> she is inside her
     fence but has swung into the red sector her owner set; the alarm says it is a swing, not a
@@ -136,7 +138,9 @@
     her owner&rsquo;s screen says so. <strong>Silence:</strong> the boat reports about every 20 seconds;
     with the app open, a minute and a half without one says the link is going stale and three
     minutes sounds the alarm. With the app closed, silence is judged at fifteen minutes by a
-    notification this phone keeps ahead of itself. <strong>Ended:</strong> the owner disarmed or
+    notification this phone keeps ahead of itself. <strong>No signal here:</strong> with the app open,
+    this phone cannot reach iCloud, so it cannot hear the boat. The screen says so after a minute and a
+    half, and the phone sounds at three minutes. <strong>Ended:</strong> the owner disarmed or
     stopped sharing, which is a stand-down, not an alarm. Every age is measured by iCloud&rsquo;s clock,
     never the boat&rsquo;s.</p>
   </details>
@@ -173,7 +177,8 @@
   <details>
     <summary>Can I silence or stop the alarm on the boat from here?</summary>
     <p>No. <strong>Silence here</strong> quiets your phone only; the boat keeps its own watch and
-    only the boat can disarm it. Crew can watch and find; they cannot change anything aboard. That is
+    only the boat can disarm it. A drag you silence here sounds again if the boat goes 50 ft farther
+    out. Crew can watch and find; they cannot change anything aboard. That is
     deliberate: a lost phone ashore must never become an unwatched boat.</p>
   </details>
 
@@ -200,7 +205,8 @@
     <summary>The arrow is gray, or says to move the phone in a figure eight.</summary>
     <p>The compass is not yet trusted. Move the phone in a figure eight for a few seconds, away from
     steel and magnets — a winch, a stanchion, a phone case with a magnet. The bearing and distance
-    figures still print while the arrow is gray, because they need no compass.</p>
+    figures still print while the arrow is gray, because they need no compass. If there is no arrow, the
+    compass has not reported yet. The bearing and distance are still good.</p>
   </details>
 
   <details>
@@ -231,6 +237,13 @@
     is where she should not be, and if she spends three fixes there the boat sounds a swing alarm
     and so does your phone, with its own words. It is a different kind of trouble from dragging:
     she is inside her fence.</p>
+  </details>
+
+  <details>
+    <summary>What are the wind and current rows?</summary>
+    <p>The National Weather Service&rsquo;s forecast wind and the predicted current at the boat, for the
+    hour. They show when the owner has filled them in, on Anchoring 2.9.0 or later. Wind from Apple
+    Weather is not sent.</p>
   </details>
 
   <details>

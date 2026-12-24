@@ -80,9 +80,9 @@
     <p>It works out how much anchor rode to pay out for the conditions you&rsquo;re in, picks the best
     anchor-and-rode combination from the gear you actually carry, and tells you plainly what to
     watch — thin holding, a bottom your anchor won&rsquo;t set in, not enough water under the keel at
-    low tide. It covers regular anchoring, mooring balls, Med mooring, lines ashore, and Bahamian
-    moors, plus a storm mode. It runs offline, except for the optional map under the watch
-    plot.</p>
+    low tide. It covers regular anchoring, mooring balls, Med mooring, lines ashore, Bahamian
+    moors, and two anchors in a V for a storm. The plan works offline. The forecast, the satellite
+    map and the NOAA chart need a signal.</p>
   </details>
 
   <details>
@@ -231,11 +231,11 @@
 
   <details>
     <summary>Does the forecast need a signal?</summary>
-    <p>Yes. Fill from the forecast is the one part of the plan that needs a signal, and only when
-    you tap it. It sends the boat&rsquo;s position to Apple Weather (or, where Apple Weather does not
-    answer, the US National Weather Service) and fills the wind, gusts, a front due and the sea.
-    Nothing is sent until you tap. The tides, the currents and the rest of the plan work with no
-    signal.</p>
+    <p>Yes. Tap <strong>Fill in for right now</strong>, or <strong>Fill in this plan</strong>. The
+    forecast part sends the position of the boat, or of the place you are planning for, to Apple
+    Weather (or, where Apple Weather does not answer, the US National Weather Service), and to NOAA
+    for nearby water levels. Nothing is sent until you tap. The tides, the currents and the chart
+    notes are carried in the app and need no signal.</p>
   </details>
 
   <details>
@@ -247,7 +247,7 @@
   </details>
 
   <details>
-    <summary>What does Read the chart here tell me?</summary>
+    <summary>What does Read the chart tell me?</summary>
     <p>The bottom note and the charted depth nearest the boat, from NOAA&rsquo;s charts, carried in
     the app. Where the chart says soft mud, hard sand or shells within a quarter mile, the app
     offers it as tonight&rsquo;s holding ground. Where it says only mud or only sand, it leaves the
@@ -324,7 +324,7 @@
   <details>
     <summary>How does the anchor watch work?</summary>
     <p>Mark the drop on the Watch tab and the app draws a fence from tonight&rsquo;s plan — the swing
-    circle plus a margin for GPS scatter when you lie to one anchor, the corridor between two
+    circle plus a margin for GPS scatter when you lie to one anchor or to two in a V, the corridor between two
     anchors for a Bahamian moor, and a tight ring around a boat held by a quay or by lines ashore.
     It then reads the GPS and plots the boat against the fence, north up or heads up as you choose, with the trail of
     everywhere she has ranged. You can mark from the bow, midships, or the stern; point the phone
@@ -332,6 +332,13 @@
     &ldquo;always&rdquo; when you arm and the watch keeps running with the phone locked or another app in
     front; decline and it runs with the app open, as before. Plug the phone in either way — the
     GPS is what uses the battery.</p>
+  </details>
+
+  <details>
+    <summary>Can I try the watch without being at anchor?</summary>
+    <p>Yes. In Settings, switch on <strong>Demo place</strong>, then arm the watch. Tap
+    <strong>Drag her</strong> to hear the alarm and <strong>Bring her back</strong> to stop it. A demo
+    watch is never shared. The demo is off whenever the app starts.</p>
   </details>
 
   <details>
@@ -356,8 +363,15 @@
     <p>By design. GPS scatters, and one wandering fix at three in the morning is not a drag. The
     alarm needs several consecutive fixes clearly outside the fence, beyond the fix&rsquo;s own reported
     accuracy, so it takes a few seconds to be sure. An alarm that cries wolf gets disarmed for
-    good, which is worse than one that takes a breath. If the GPS goes quiet or the app is closed,
-    the screen says the watch has stopped rather than pretending to guard you.</p>
+    good, which is worse than one that takes a breath. If the GPS goes quiet, the
+    screen says the watch is not watching. If the app is closed, a notice says so within two minutes.</p>
+  </details>
+
+  <details>
+    <summary>It says &ldquo;GPS is weak here.&rdquo;</summary>
+    <p>The position is worse than 100 ft either side. The anchor mark may be off by that much, and
+    the alarm may come late. Give the phone or iPad a clear view of the sky. If the message mentions
+    Precise Location, turn it on for Rainbow&rsquo;s End in iOS Settings. You can still arm the watch.</p>
   </details>
 
   <details>
@@ -383,9 +397,8 @@
 
   <details>
     <summary>Can I stop the screen ruining my night vision?</summary>
-    <p>Yes, from version 1.10.0. On the Watch tab, under the plot, switch on
-    <strong>Night view</strong>: the whole app turns red on black, not just that screen, so
-    opening the Anchor tab at three in the morning does not flash you white. Red is kindest to
+    <p>Yes. Switch on <strong>Night view</strong>, in Settings or on the Watch tab. The whole app
+    turns red on black. Red is kindest to
     eyes that have adapted to the dark, which means nothing on any screen is any other color
     &mdash; so green, amber and red can no longer say calm, warning and alarm. Brightness says it
     instead: a quiet boat is the dimmest thing in the cabin, an alarm the brightest, and the word
@@ -413,17 +426,17 @@
     as well as the iPad: the farthest she lay from the mark, her least sea room, and how many
     times the early warning chimed, each with the time it happened. Every figure is judged
     against the fence as it stood at that moment, so widening the fence at two in the morning
-    does not rewrite what happened at midnight. The record lives with the watch and goes when you
-    disarm.</p>
+    does not rewrite what happened at midnight. This record goes when you disarm. A watch of an hour or
+    more is kept in the anchorage log.</p>
   </details>
 
   <details>
-    <summary>What is the map under the plot?</summary>
-    <p>Switch Map on under the plot and Apple&rsquo;s satellite imagery of the anchorage appears under
-    the same fence, hull and trail, in the same place, so the shore, the docks and your neighbors
-    sit around the picture. It needs a signal and comes from Apple; the plot, the alarm and
-    everything else work exactly the same with it off. It is not a chart — no depths, no marks —
-    and the imagery may be years old.</p>
+    <summary>What can I show under the plot?</summary>
+    <p>Choose <strong>Plot only</strong>, <strong>Satellite</strong> or <strong>Chart</strong>.
+    Satellite is Apple&rsquo;s imagery. It shows no depths or marks, and it may be years old. It needs a
+    signal. Chart is NOAA&rsquo;s chart, in US waters, with depths, hazards and buoys. It needs a signal
+    the first time you view an area. Do not navigate by it. The plot and the alarm work the same with
+    any of the three.</p>
   </details>
 
   <details>
@@ -527,6 +540,8 @@
     <p>From version 1.6.0 the Monitor hears the boat with the app closed: a breach, a quiet GPS or
     a stand-down reaches crew as a notification within seconds, and silence after fifteen minutes.
     That needs the crew phone signed into iCloud; watching with the app open does not.</p>
+    <p>Crew also see the predicted current and the National Weather Service&rsquo;s forecast wind, where
+    you have filled them in. Wind from Apple Weather is not sent.</p>
   </details>
 
   <details>
@@ -544,14 +559,14 @@
 
   <details>
     <summary>Does it need internet or my location?</summary>
-    <p>Not for the calculator: Rainbow&rsquo;s End Anchoring works offline except for the optional map under the
-    watch plot, which needs a signal to draw Apple&rsquo;s imagery and is off unless you switch it on, and
-    Fill from the forecast, which needs a signal when you tap it and sends the boat&rsquo;s position to
-    Apple Weather or the US National Weather Service, and to NOAA, for that spot&rsquo;s forecast and water
-    levels. The tide and current fills work offline, from NOAA&rsquo;s data carried in the app. Nothing
-    you enter leaves your device. The anchor watch asks for location permission — and, from version 1.6.0, to use it
+    <p>The plan, the tides and the currents work offline. The forecast, the satellite map and the
+    NOAA chart need a signal. The forecast sends the position of the boat, or of the place you are
+    planning for, to Apple Weather or the US National Weather Service, and to NOAA for water levels.
+    The map and the chart send the area shown to Apple or NOAA. Your gear and saved boats are never
+    shared.</p>
+    <p>The anchor watch asks for location permission — and, from version 1.6.0, to use it
     &ldquo;always&rdquo;, so the watch can keep running with the phone locked — and reads the GPS — which is satellites, not internet — on the device alone. The remote watch and
-    sharing with crew are the features that need a connection: switch on &ldquo;Share to my other
+    sharing with crew also need a connection: switch on &ldquo;Share to my other
     devices&rdquo; and the watch, and only the watch, is copied to your own iCloud so your other devices
     can monitor it; switch on &ldquo;Share with crew&rdquo; and it is published encrypted under a code for the
     people you give the code to. Both are off by default, and we never see what either sends. The app also asks
@@ -585,10 +600,9 @@
 
   <details>
     <summary>How do refunds work?</summary>
-    <p>Purchases are handled by Apple and Google, so refunds are too — through
-    <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> for the App Store, or
-    your order history on Google Play. I never see your payment details and can&rsquo;t issue refunds
-    directly.</p>
+    <p>Apple handles purchases, so it handles refunds too, at
+    <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. We never see your
+    payment details and cannot issue refunds.</p>
   </details>
 
   <div class="contact">
